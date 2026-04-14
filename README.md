@@ -1,5 +1,5 @@
 <h1 align="center">Phil 🌐</h1>
-<h3 align="center">Software developer, Hybrid app specialist.</h3>
+<h3 align="center">Solution Architect, AI, Web & Mobile Apps</h3>
 
 ---
 
@@ -11,21 +11,18 @@
 
 ### 💼 Core Initiatives
 
+🛒 [**basecom**](https://basecom.de/en/technologies/shopify)  
+Solution Architect designing and delivering Shopify Plus e-commerce platforms for B2C, B2B, and D2C clients across industries — from custom Hydrogen storefronts to PIM/ERP/CRM integrations.
+
 👨‍👩‍👦 [**ZwergenNetwork**](#)  
 Revolutionizing early education by bridging communication between parents and kindergarten teachers.
-
-🍻 [**Getrnk**](#)  
-Your go-to social network for sharing drinks, moments, and connecting with friends.
-
-🛍️ [**Collect&Claim**](#)  
-Empowering local businesses through a digitized stamp loyalty program.
 
 ---
 
 ### 🎨 Side Projects
 
-🍔 [**OpenCalc - Open Source Ionic Calorie Tracker**](http://github.com/B-IT-Projects-GmbH/open-calc/commits/main/)  
-An Open Source Ionic App that helps the user track their calories without any paid subscriptions.
+🚣 [**Raft**](https://github.com/Phil0xFF/raft)  
+A self-hosted deployment platform that lets you deploy Docker, Node.js, or Python projects on your local network via CLI.
 
 🏠 [**Homebridge Plugin for Lupusec XT2 Alarm System**](https://github.com/Phil0xFF/homebridge-lupus-security)  
 A dedicated plugin to enhance the functionality and security of Lupusec XT2 home alarm systems.
