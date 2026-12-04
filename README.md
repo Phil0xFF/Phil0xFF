@@ -1,5 +1,5 @@
 <h1 align="center">Phil 🌐</h1>
-<h3 align="center">Solution Architect, AI, Web & Mobile Apps</h3>
+<h3 align="center">Head of Development @ NICCOS · Shopify, AI, Web & Mobile Apps</h3>
 
 ---
 
@@ -11,8 +11,8 @@
 
 ### 💼 Core Initiatives
 
-🛒 [**basecom**](https://basecom.de/en/technologies/shopify)  
-Solution Architect designing and delivering Shopify Plus e-commerce platforms for B2C, B2B, and D2C clients across industries — from custom Hydrogen storefronts to PIM/ERP/CRM integrations.
+🛒 [**NICCOS**](https://www.niccos.com)  
+Head of Development at a Shopify agency: building Shopify Plus stores, custom and public Shopify apps, ERP/PIM integrations and AI-powered tooling for brands across Europe.
 
 👨‍👩‍👦 [**ZwergenNetwork**](#)  
 Revolutionizing early education by bridging communication between parents and kindergarten teachers.
@@ -34,7 +34,7 @@ Safeguard your mobile applications by detecting and restricting access on compro
 
 ### 📫 Contact Information
 
-- 💌 [Email me](mailto:phil.miletic@b-it-projects.de)
+- 💌 [Email me](mailto:phil@niccos.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/phil-miletic-4a6b421b0/)
 
 ---
