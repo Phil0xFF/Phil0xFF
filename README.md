@@ -21,9 +21,6 @@ Revolutionizing early education by bridging communication between parents and ki
 
 ### 🎨 Side Projects
 
-🚣 [**Raft**](https://github.com/Phil0xFF/raft)  
-A self-hosted deployment platform that lets you deploy Docker, Node.js, or Python projects on your local network via CLI.
-
 🏠 [**Homebridge Plugin for Lupusec XT2 Alarm System**](https://github.com/Phil0xFF/homebridge-lupus-security)  
 A dedicated plugin to enhance the functionality and security of Lupusec XT2 home alarm systems.
 
